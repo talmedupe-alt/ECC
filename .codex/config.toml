@@ -1,10 +1,14 @@
 #:schema https://developers.openai.com/codex/config-schema.json
 
+<<<<<<< HEAD
 # ECC project-scoped reference: guidance, features and local role definitions.
 # Trusted-project loading, precedence and supported keys depend on the Codex
 # version and higher-level policy. Omitted settings inherit other config layers.
 # This file does not certify effective permissions or prevent configured tools
 # from running. The referenced role files retain their read-only sandbox requests.
+=======
+# ECC — Codex Reference Configuration
+>>>>>>> origin/chore/ecc-name-retire
 #
 # Explicit user installs use the separate user-config.example.toml reference.
 # Do not copy this project file as an equivalent user-level baseline. The user

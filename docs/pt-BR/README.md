@@ -236,7 +236,11 @@ export ECC_DISABLED_HOOKS="pre:bash:tmux-reminder,post:edit:typecheck"
 
 ```
 ECC/
+<<<<<<< HEAD
 |-- agents/           # 72 subagentes especializados para delegação
+=======
+|-- agents/           # 28 subagentes especializados para delegação
+>>>>>>> origin/chore/ecc-name-retire
 |-- skills/           # Definições de fluxo de trabalho e conhecimento de domínio
 |-- commands/         # Comandos slash para execução rápida
 |-- rules/            # Diretrizes sempre seguidas (copiar para ~/.claude/rules/)
